@@ -1,0 +1,2 @@
+# Deny access to uploaded files
+Deny from all

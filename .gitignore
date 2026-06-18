@@ -1,0 +1,10 @@
+# ConvertKit .gitignore
+*.db
+*.sqlite
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+output/*
+!output/.gitkeep
+!output/.htaccess
+config/donate.php

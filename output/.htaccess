@@ -1,0 +1,2 @@
+# Deny access to output files
+Deny from all
